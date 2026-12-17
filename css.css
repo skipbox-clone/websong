@@ -1,0 +1,160 @@
+.nav-logo {
+
+    padding: 10px;
+    
+    
+    
+
+}
+
+.nav-logo h3 {
+
+    border-bottom: 2px solid dodgerblue;
+    float: left;
+    position: relative;
+    left: 50%;
+    transform: translate(-50%);
+    padding: 6px 0;
+    font-size: 20px;
+}
+
+.nav-list ul {
+
+    text-align: center;
+
+}
+
+.nav-list ul li {
+
+padding: 0 40px;
+margin: 0 40px;
+
+
+}
+
+.nav-list ul li a:hover {
+
+    color: rgb(255, 61, 213);
+    text-decoration: none;
+    
+    }
+
+.active {
+
+    color: blue;
+}
+
+.main {
+
+    background: url("image/Home_bg.png");
+    padding: 130px 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: center;
+}
+
+.main-title {
+
+    color: rgb(247, 233, 247);
+
+}
+.sub-title {
+
+    color: yellow;
+    letter-spacing: 2px;
+}
+
+.btn-main {
+
+    color:rgb(0, 0, 0);
+
+    background-color: rgb(160, 173, 241);
+    
+    padding: 10px 30px;
+    border: 2px solid pink (255, 255, 255);
+    border-radius: 100px;
+    transition: 1000ms;
+
+}
+
+.btn-main:hover {
+
+    color: slateblue;
+    background-color: springgreen;
+    background: transparent;
+
+}
+
+
+.restart-h2 h2 {
+
+    margin-top: 0;
+    text-align: center;
+    color: dodgerblue;
+
+}
+
+
+
+.contact p {
+
+    text-align: justify ;
+}
+
+.center-h3 h3 {
+
+    text-align: center;
+
+}
+
+
+}
+
+.restarth2 h2 {
+
+
+    margin-top: 0;
+    text-align: center;
+    
+
+}
+
+
+
+
+.mt-50{
+
+margin: 50px;
+
+}
+
+.mb-50 {
+
+    margin: 50px;
+
+}
+
+.mtb-50 {
+
+    margin: 50px 0;
+
+}
+
+
+.p {
+
+    text-align: justify;
+
+}
+
+.footer {
+
+    background: black;
+    padding: 20px 20px;
+    text-align: center;
+    color: deeppink;
+    font-size: px;
+
+}
+
