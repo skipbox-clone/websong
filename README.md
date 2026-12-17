@@ -25,7 +25,9 @@ CMD ["apachectl", "-D", "FOREGROUND"]
 cd webson
 
 docker build -t websongs:version2 .
+
 docker images
+
 docker run -d -p 8080:80 --name my-container websongs:version2
 
 curl http://localhost:8080
@@ -43,7 +45,9 @@ docker push toelwinmyintskipbox/websongs:verson2
 # kubernate deploy run test yaml
 
 kubectl create deployment websongs --image=toelwinmyintskipbox/websongs:version1 --replicas=4 --dry-run=client -o yaml > websongsv1.yaml
+
 kubectl apply -f websongs.yaml
+
 kubectl port-forward deployments/websong 8080:80
 
 curl http://localhost:8080
